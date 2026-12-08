@@ -3,7 +3,7 @@ import WelcomePreviewPhoto from '~/components/welcome/PreviewPhoto.vue'
 
 // Sample data, drawn like a list on the trip page: a place, a note and a checklist.
 // Add a file in public/ (e.g. '/welcome/tsukiji.jpg') to show the place's photo.
-const placePhoto: string | undefined = undefined
+const placePhoto: string | undefined = '/tsukiji.jpg'
 const entries = [
   { label: 'teamLab Planets', checked: true },
   { label: 'Shibuya Sky', checked: false },

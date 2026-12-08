@@ -17,9 +17,9 @@ const days: { number: number, date: string, stops: PreviewStop[] }[] = [
     number: 1,
     date: '2027-03-28',
     stops: [
-      { name: 'Senso-ji', time: { start: '09:00', end: '10:30' } },
-      { name: 'Tokyo Skytree', time: { start: '11:00', end: '12:30' } },
-      { name: 'Meiji Jingu' },
+      { name: 'Senso-ji', time: { start: '09:00', end: '10:30' }, photo: '/sensoji.png' },
+      { name: 'Tokyo Skytree', time: { start: '11:00', end: '12:30' }, photo: '/skytree.png' },
+      { name: 'Meiji Jingu', photo: '/meiji.jpg' },
     ],
   },
   {
