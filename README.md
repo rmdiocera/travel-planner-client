@@ -1,8 +1,6 @@
 # Dayfarer
 
-A travel planner for organizing trips into itineraries. This repository is the frontend, built with Nuxt 4 and Nuxt UI. It talks to a separate Laravel API.
-
-<!-- TODO: link the backend repository -->
+A travel planner for organizing trips into itineraries. This repository is the frontend, built with Nuxt 4 and Nuxt UI. It talks to a separate [Laravel API](https://github.com/rmdiocera/rd-travel-planner).
 
 ![Welcome page](.github/screenshot.png)
 
