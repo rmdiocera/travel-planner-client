@@ -22,7 +22,7 @@ describe('Itineraries API', () => {
 
   const itineraries = [
     {
-      name: 'Trip to Nagoya and Osaka',
+      name: 'Trip to Kyoto and Osaka',
       start_date: fakeDateBetween(now.add({ months: 6, weeks: 1 }).toString(), now.add({ months: 6, weeks: 3 }).toString()),
       end_date: fakeDateBetween(now.add({ months: 6, weeks: 3 }).toString(), now.add({ months: 7 }).toString()),
     },

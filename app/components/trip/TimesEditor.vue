@@ -66,7 +66,6 @@ async function save() {
       >
         <UInputTime
           v-model="arrive"
-          :hour-cycle="24"
           class="w-full"
           data-testid="times-arrive"
         />
@@ -77,7 +76,6 @@ async function save() {
       >
         <UInputTime
           v-model="leave"
-          :hour-cycle="24"
           class="w-full"
           data-testid="times-leave"
         />

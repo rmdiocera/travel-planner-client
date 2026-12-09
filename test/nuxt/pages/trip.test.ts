@@ -906,7 +906,7 @@ describe('Trip page', () => {
       const { wrapper } = await mountTripPage()
 
       const day = wrapper.findAll('[data-testid="trip-day"]')[1]!.text()
-      expect(day).toContain('08:00')
+      expect(day).toContain('8:00')
       expect(day).toContain('10:00')
       expect(day).toContain('Any time')
       expect(day).toContain('Place s1')
@@ -951,7 +951,7 @@ describe('Trip page', () => {
 
         expect(clientMock).toHaveBeenCalledWith('/api/v1/itineraries/t1/spots/s1', {
           method: 'PATCH',
-          body: { visit_date: '2027-03-15', start_time: '08:00', end_time: '10:00' },
+          body: { visit_date: '2027-03-15', start_time: '8:00 AM', end_time: '10:00 AM' },
         })
         expect(spotsRefreshMock).toHaveBeenCalled()
       })

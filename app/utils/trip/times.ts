@@ -1,6 +1,17 @@
-// "14:00:00" from the API as "14:00".
+import { parseTime } from '@internationalized/date'
+
 export function formatTime(time: string | null): string | null {
-  return time ? time.slice(0, 5) : null
+  if (time) {
+    const parsedTime = parseTime(time)
+    
+    const period = parsedTime.hour >= 12 ? 'PM' : 'AM'
+    const hour = parsedTime.hour % 12 || 12
+    const minute = String(parsedTime.minute).padStart(2, '0')
+
+    return `${hour}:${minute} ${period}`;
+  }
+
+  return null
 }
 
 // True when the stops that have a start time aren't in start-time order. Untimed stops are ignored,
