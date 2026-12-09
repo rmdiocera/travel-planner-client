@@ -163,10 +163,10 @@ describe('TripStopRow', () => {
       const wrapper = await mountRow(makeSpot('s1', '2027-03-13', timed))
 
       const inline = wrapper.find('[data-testid="stop-time-inline"]')
-      expect(inline.text()).toBe('09:00 – 11:30')
+      expect(inline.text()).toBe('9:00 AM – 11:30 AM')
       expect(inline.classes()).toContain('md:hidden')
       const column = wrapper.find('[data-testid="stop-time"]')
-      expect(column.text()).toContain('09:00')
+      expect(column.text()).toContain('9:00')
       expect(column.text()).toContain('11:30')
       expect(column.classes()).toEqual(expect.arrayContaining(['hidden', 'md:block']))
     })
@@ -174,7 +174,7 @@ describe('TripStopRow', () => {
     it('shows only the start under the name when there is no end time', async () => {
       const wrapper = await mountRow(makeSpot('s1', '2027-03-13', { start_time: '09:00:00', end_time: null }))
 
-      expect(wrapper.find('[data-testid="stop-time-inline"]').text()).toBe('09:00')
+      expect(wrapper.find('[data-testid="stop-time-inline"]').text()).toBe('9:00 AM')
     })
 
     it('shows no time under the name for a stop with no time', async () => {

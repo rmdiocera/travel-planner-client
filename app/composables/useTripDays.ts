@@ -109,7 +109,7 @@ export function useTripDays(itineraryId: string, trip: Ref<Itinerary | null>) {
       })
       replaceStop({ ...stop, ...response.data })
       // A new start time can move the stop within its day on the server, so the day is loaded again.
-      if (start !== formatTime(stop.start_time)) {
+      if (stop.start_time && start !== stop.start_time.slice(0, 5)) {
         await refresh()
       }
       return true

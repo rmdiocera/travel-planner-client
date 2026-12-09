@@ -218,7 +218,7 @@ describe('useTripDays', () => {
 
       expect(clientMock).toHaveBeenCalledWith('/api/v1/itineraries/t1/spots/s1', {
         method: 'PATCH',
-        body: { visit_date: '2027-03-14', start_time: '08:00', end_time: '10:00' },
+        body: { visit_date: '2027-03-14', start_time: '8:00 AM', end_time: '10:00 AM' },
       })
       expect(refreshMock).toHaveBeenCalled()
     })

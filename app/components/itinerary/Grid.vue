@@ -63,8 +63,14 @@ const items = (itinerary: Itinerary) => [
       >
         <div class="aspect-video overflow-hidden">
           <NuxtImg
-            src="/oc1.jpg"
-            class="w-full h-full object-fit rounded-md"
+            src="images/cover-placeholder-light.svg"
+            class="block dark:hidden w-full h-full object-cover rounded-md"
+            loading="lazy"
+          />
+          <NuxtImg
+            src="images//cover-placeholder-dark.svg"
+            class="hidden dark:block w-full h-full object-cover rounded-md"
+            loading="lazy"
           />
         </div>
         <div class="flex flex-col px-2 py-4">

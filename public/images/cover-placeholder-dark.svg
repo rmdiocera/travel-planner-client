@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 640 480" role="img" aria-label="Trip cover placeholder: a dotted route with three pins and a map pin">
+  <!-- Trip cover placeholder, dark. Dayfarer visual polish (docs/nice-to-have/visual-polish.md).
+       Wash: Tailwind v4 teal-900 / teal-950 / stone-900. Route teal-500, pins teal-600. The map pin stays teal-700 because it sits on
+       the white disc (teal-400, the dark-mode primary, would be 1.7:1 there). -->
+  <defs>
+    <linearGradient id="wash" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b4f4a"/>
+      <stop offset="0.5" stop-color="#022f2e"/>
+      <stop offset="1" stop-color="#1c1917"/>
+    </linearGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#000" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+  <rect width="640" height="480" fill="url(#wash)"/>
+  <g transform="translate(0 120) scale(2)" fill="none" opacity="0.8">
+    <path d="M12 96 C 72 104, 84 28, 148 44 S 236 104, 304 30" stroke="#00bba7" stroke-width="2.5" stroke-dasharray="1 8" stroke-linecap="round"/>
+    <circle cx="12" cy="96" r="6" fill="#009689"/>
+    <circle cx="304" cy="30" r="7.5" fill="#ffffff" stroke="#00bba7" stroke-width="3"/>
+  </g>
+  <circle cx="320" cy="240" r="48" fill="#ffffff" fill-opacity="0.9" filter="url(#soft)"/>
+  <g transform="translate(284 204) scale(3)" fill="none" stroke="#00786f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/>
+    <circle cx="12" cy="10" r="3"/>
+  </g>
+</svg>

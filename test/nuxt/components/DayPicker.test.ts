@@ -54,7 +54,7 @@ describe('TripDayPicker', () => {
 
     const chosen = wrapper.find('[data-testid="day-option-2027-03-13"]')
     expect(chosen.attributes('aria-checked')).toBe('true')
-    expect(wrapper.find('[data-testid="day-times-2027-03-13"]').text()).toContain('08:00')
+    expect(wrapper.find('[data-testid="day-times-2027-03-13"]').text()).toContain('8:00')
     expect(wrapper.find('[data-testid="day-times-2027-03-13"]').text()).toContain('Any time')
   })
 })

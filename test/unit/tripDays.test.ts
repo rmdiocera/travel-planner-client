@@ -81,7 +81,7 @@ describe('tripDateLine', () => {
 
 describe('formatTime', () => {
   it('drops the seconds', () => {
-    expect(formatTime('14:00:00')).toBe('14:00')
+    expect(formatTime('14:00:00')).toBe('2:00 PM')
   })
 
   it('passes null through', () => {

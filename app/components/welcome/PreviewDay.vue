@@ -17,8 +17,8 @@ const days: { number: number, date: string, stops: PreviewStop[] }[] = [
     number: 1,
     date: '2027-03-28',
     stops: [
-      { name: 'Senso-ji', time: { start: '09:00', end: '10:30' }, photo: '/sensoji.png' },
-      { name: 'Tokyo Skytree', time: { start: '11:00', end: '12:30' }, photo: '/skytree.png' },
+      { name: 'Senso-ji', time: { start: '9:00 AM', end: '10:30 AM' }, photo: '/sensoji.png' },
+      { name: 'Tokyo Skytree', time: { start: '11:00 AM', end: '12:30 PM' }, photo: '/skytree.png' },
       { name: 'Meiji Jingu', photo: '/meiji.jpg' },
     ],
   },
@@ -26,7 +26,7 @@ const days: { number: number, date: string, stops: PreviewStop[] }[] = [
     number: 2,
     date: '2027-03-29',
     stops: [
-      { name: 'Tsukiji Outer Market', time: { start: '08:00', end: '09:30' } },
+      { name: 'Tsukiji Outer Market', time: { start: '08:00 AM', end: '09:30 AM' } },
     ],
   },
 ]
